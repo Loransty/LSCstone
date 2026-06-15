@@ -1,0 +1,6 @@
+{
+  "name": "SMM-Презентация для SLC",
+  "description": "Сайт-презентация услуг SMM-сопровождения и видеопродакшена для SLC (производство изделий из натурального камня премиум-класса).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
